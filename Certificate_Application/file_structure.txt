@@ -1,0 +1,15 @@
+auth.php
+index.php
+header.php
+footer.php
+certificate_application_form.php
+submit_certificate_application_form.php
+db_connect.php
+admin/login.php
+admin/dasboard.php
+admin/forgot_password.php
+admin/logout.php
+admin/reset_password.php
+admin/config 
+
+

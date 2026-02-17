@@ -1,0 +1,15 @@
+[13-Dec-2025 12:21:55 Asia/Dhaka] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/masudphy/public_html/Certificate_Application/chairman_section/view_certificate_application.php on line 304
+[13-Dec-2025 12:21:55 Asia/Dhaka] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/masudphy/public_html/Certificate_Application/chairman_section/view_certificate_application.php on line 492
+[13-Dec-2025 17:20:23 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'masudphy_Certificate_Application.certificate_applications' doesn't exist in /home/masudphy/public_html/Certificate_Application/chairman_section/chair_dasboard.php:211
+Stack trace:
+#0 /home/masudphy/public_html/Certificate_Application/chairman_section/chair_dasboard.php(211): mysqli->prepare('SELECT * FROM c...')
+#1 {main}
+  thrown in /home/masudphy/public_html/Certificate_Application/chairman_section/chair_dasboard.php on line 211
+[13-Dec-2025 17:22:40 Asia/Dhaka] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/masudphy/public_html/Certificate_Application/chairman_section/view_certificate_application.php on line 304
+[13-Dec-2025 17:22:40 Asia/Dhaka] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/masudphy/public_html/Certificate_Application/chairman_section/view_certificate_application.php on line 492
+[13-Dec-2025 18:00:04 Asia/Dhaka] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/masudphy/public_html/Certificate_Application/chairman_section/view_certificate_application.php on line 304
+[13-Dec-2025 18:00:04 Asia/Dhaka] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/masudphy/public_html/Certificate_Application/chairman_section/view_certificate_application.php on line 492
+[13-Dec-2025 18:00:35 Asia/Dhaka] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/masudphy/public_html/Certificate_Application/chairman_section/view_certificate_application.php on line 304
+[13-Dec-2025 18:00:35 Asia/Dhaka] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/masudphy/public_html/Certificate_Application/chairman_section/view_certificate_application.php on line 492
+[14-Dec-2025 21:32:19 Asia/Dhaka] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/masudphy/public_html/Certificate_Application/chairman_section/view_certificate_application.php on line 304
+[14-Dec-2025 21:32:19 Asia/Dhaka] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/masudphy/public_html/Certificate_Application/chairman_section/view_certificate_application.php on line 492
